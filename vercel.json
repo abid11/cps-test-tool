@@ -1,0 +1,1 @@
+{"cleanUrls":true,"rewrites":[{"source":"/((?!sitemap.xml|robots.txt|ads.txt).*)","destination":"/index.html"}]}
